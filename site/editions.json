@@ -29,6 +29,152 @@
     ]
   },
   {
+    "date": "2026-12-21",
+    "retrospective": true,
+    "stories": [
+      {
+        "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+        "title": "A macOS app brings local speech and text AI across applications",
+        "summary": "The open-source cross-app-local-ai project combines transcription, text generation and speech synthesis on the same Mac.",
+        "published": "2026-12-21T18:55:13+00:00",
+        "source": "AWS ML",
+        "topic": "Open source"
+      },
+      {
+        "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+        "title": "Hebbia reports 40% fewer steps for financial research",
+        "summary": "Hebbia says GPT-6.3 Astra shortened the process of finding answers for deal teams working across financial documents.",
+        "published": "2026-12-21T00:00:00+00:00",
+        "source": "OpenAI",
+        "topic": "Applied AI"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "retrospective": true,
+    "stories": [
+      {
+        "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+        "title": "US Senate passes a package of AI chip export controls",
+        "summary": "TechCrunch reported unanimous Senate approval. The bill still faced consideration by the House at the time of reporting.",
+        "published": "2026-12-20T21:05:06+00:00",
+        "source": "TechCrunch",
+        "topic": "AI policy"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "retrospective": true,
+    "stories": [
+      {
+        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "title": "Anthropic draws criticism over limits on AI research",
+        "summary": "Anthropic announced new restrictions on researchers’ use of its models. Critics questioned how the rules would affect competing labs.",
+        "published": "2026-12-19T20:05:57+00:00",
+        "source": "TechCrunch",
+        "topic": "AI policy"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "retrospective": true,
+    "stories": [
+      {
+        "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+        "title": "SageMaker adds numeric targets for inference recommendations",
+        "summary": "Teams can specify concrete performance requirements instead of asking for a general improvement in cost or speed.",
+        "published": "2026-12-18T18:44:55+00:00",
+        "source": "AWS ML",
+        "topic": "Infrastructure"
+      },
+      {
+        "url": "https://openai.com/business/customer-stories/qodo",
+        "title": "Qodo reports faster code reviews using fewer tokens",
+        "summary": "Qodo says moving from GPT-5.5 to GPT-5.6 made reviews 1.5× as fast while cutting token consumption in half.",
+        "published": "2026-12-18T00:00:00+00:00",
+        "source": "OpenAI",
+        "topic": "Developer tools"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "retrospective": true,
+    "stories": [
+      {
+        "url": "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
+        "title": "Databricks tests what happens after document retrieval",
+        "summary": "On OfficeQA Pro V2, the team evaluated document reading and Python calculations alongside NVIDIA retrieval to answer questions grounded in files.",
+        "published": "2026-12-17T20:00:00+00:00",
+        "source": "Databricks",
+        "topic": "Data science"
+      },
+      {
+        "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+        "title": "GS Caltex puts model deployments on a common pipeline",
+        "summary": "GS Caltex and GS Neotek consolidated model deployments into a shared template and Jenkins pipeline before adding an agent.",
+        "published": "2026-12-17T18:31:34+00:00",
+        "source": "AWS ML",
+        "topic": "Machine learning"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "retrospective": true,
+    "stories": [
+      {
+        "url": "https://huggingface.co/blog/tokenizers-v1-release",
+        "title": "Hugging Face reports tokenization speedups of up to 50×",
+        "summary": "Compared with version 0.23, Tokenizers 1.0 returned identical token IDs in 99.99% of the encodings the team measured.",
+        "published": "2026-12-16T00:00:00+00:00",
+        "source": "Hugging Face",
+        "topic": "Machine learning"
+      },
+      {
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+        "title": "Gemini Live adds two models for real-time conversations",
+        "summary": "DeepMind introduced Gemini Live 1 and Live Duplex 1 for audio and video exchanges where participants can speak and listen at the same time.",
+        "published": "2026-12-16T20:03:38+00:00",
+        "source": "Google DeepMind",
+        "topic": "AI models"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "retrospective": true,
+    "stories": [
+      {
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+        "title": "Google examines 60 million AI interactions",
+        "summary": "Google’s ATLAS analysis found that roughly nine in ten conversations happened outside work, even as AI use reached nearly four in five occupations.",
+        "published": "2026-12-15T14:00:00+00:00",
+        "source": "Google AI",
+        "topic": "Data science"
+      },
+      {
+        "url": "https://huggingface.co/blog/diffusersjs",
+        "title": "Diffusers.js brings generation to the browser",
+        "summary": "Hugging Face uses WebGPU to run image, video and music generation on the reader’s own GPU without a hosted inference service.",
+        "published": "2026-12-15T00:00:00+00:00",
+        "source": "Hugging Face",
+        "topic": "Developer tools"
+      },
+      {
+        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+        "title": "Meesho separates routine code changes from riskier reviews",
+        "summary": "Meesho uses GPT-6.1 Sol and the Codex SDK to check for demonstrated bugs and route higher-risk changes to human reviewers.",
+        "published": "2026-12-15T08:00:00+00:00",
+        "source": "OpenAI",
+        "topic": "Developer tools"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "retrospective": true,
     "stories": [

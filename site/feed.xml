@@ -26,6 +26,97 @@
       <pubDate>Mon, 21 Dec 2026 19:58:28 +0000</pubDate>
     </item>
     <item>
+      <title>A macOS app brings local speech and text AI across applications</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/</link>
+      <guid>https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/</guid>
+      <description>AWS ML — The open-source cross-app-local-ai project combines transcription, text generation and speech synthesis on the same Mac.</description>
+      <pubDate>Mon, 21 Dec 2026 18:55:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hebbia reports 40% fewer steps for financial research</title>
+      <link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
+      <guid>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</guid>
+      <description>OpenAI — Hebbia says GPT-6.3 Astra shortened the process of finding answers for deal teams working across financial documents.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>US Senate passes a package of AI chip export controls</title>
+      <link>https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/</link>
+      <guid>https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/</guid>
+      <description>TechCrunch — TechCrunch reported unanimous Senate approval. The bill still faced consideration by the House at the time of reporting.</description>
+      <pubDate>Sun, 20 Dec 2026 21:05:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic draws criticism over limits on AI research</title>
+      <link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</link>
+      <guid>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</guid>
+      <description>TechCrunch — Anthropic announced new restrictions on researchers’ use of its models. Critics questioned how the rules would affect competing labs.</description>
+      <pubDate>Sat, 19 Dec 2026 20:05:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>SageMaker adds numeric targets for inference recommendations</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/</link>
+      <guid>https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/</guid>
+      <description>AWS ML — Teams can specify concrete performance requirements instead of asking for a general improvement in cost or speed.</description>
+      <pubDate>Fri, 18 Dec 2026 18:44:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Qodo reports faster code reviews using fewer tokens</title>
+      <link>https://openai.com/business/customer-stories/qodo</link>
+      <guid>https://openai.com/business/customer-stories/qodo</guid>
+      <description>OpenAI — Qodo says moving from GPT-5.5 to GPT-5.6 made reviews 1.5× as fast while cutting token consumption in half.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Databricks tests what happens after document retrieval</title>
+      <link>https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia</link>
+      <guid>https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia</guid>
+      <description>Databricks — On OfficeQA Pro V2, the team evaluated document reading and Python calculations alongside NVIDIA retrieval to answer questions grounded in files.</description>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>GS Caltex puts model deployments on a common pipeline</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/</link>
+      <guid>https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/</guid>
+      <description>AWS ML — GS Caltex and GS Neotek consolidated model deployments into a shared template and Jenkins pipeline before adding an agent.</description>
+      <pubDate>Thu, 17 Dec 2026 18:31:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hugging Face reports tokenization speedups of up to 50×</title>
+      <link>https://huggingface.co/blog/tokenizers-v1-release</link>
+      <guid>https://huggingface.co/blog/tokenizers-v1-release</guid>
+      <description>Hugging Face — Compared with version 0.23, Tokenizers 1.0 returned identical token IDs in 99.99% of the encodings the team measured.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Gemini Live adds two models for real-time conversations</title>
+      <link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</link>
+      <guid>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</guid>
+      <description>Google DeepMind — DeepMind introduced Gemini Live 1 and Live Duplex 1 for audio and video exchanges where participants can speak and listen at the same time.</description>
+      <pubDate>Wed, 16 Dec 2026 20:03:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google examines 60 million AI interactions</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/</link>
+      <guid>https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/</guid>
+      <description>Google AI — Google’s ATLAS analysis found that roughly nine in ten conversations happened outside work, even as AI use reached nearly four in five occupations.</description>
+      <pubDate>Tue, 15 Dec 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Diffusers.js brings generation to the browser</title>
+      <link>https://huggingface.co/blog/diffusersjs</link>
+      <guid>https://huggingface.co/blog/diffusersjs</guid>
+      <description>Hugging Face — Hugging Face uses WebGPU to run image, video and music generation on the reader’s own GPU without a hosted inference service.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Meesho separates routine code changes from riskier reviews</title>
+      <link>https://openai.com/business/customer-stories/meesho-code-review-codex</link>
+      <guid>https://openai.com/business/customer-stories/meesho-code-review-codex</guid>
+      <description>OpenAI — Meesho uses GPT-6.1 Sol and the Codex SDK to check for demonstrated bugs and route higher-risk changes to human reviewers.</description>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Ollive AI tests a way to flag agent policy violations</title>
       <link>https://openai.com/business/customer-stories/ollive-ai-decisions-api</link>
       <guid>https://openai.com/business/customer-stories/ollive-ai-decisions-api</guid>
