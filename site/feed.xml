@@ -25,5 +25,96 @@
       <description>AWS ML — Developers can now access both Anthropic models through Amazon Bedrock or Claude Platform on AWS.</description>
       <pubDate>Mon, 21 Dec 2026 19:58:28 +0000</pubDate>
     </item>
+    <item>
+      <title>Cohere adds a smaller transcription model</title>
+      <link>https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/</link>
+      <guid>https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/</guid>
+      <description>TechCrunch — The open-source speech release includes a Nano variant and a dictation mode that cleans up spoken language.</description>
+      <pubDate>Mon, 07 Dec 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google and Kaggle introduce a five-day AI evaluation course</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/</link>
+      <guid>https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/</guid>
+      <description>Google AI — The intensive gives developers a structured way to study how to test AI systems. Google announced registration for the course.</description>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pangram’s CEO cautions against treating AI detection as proof</title>
+      <link>https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/</link>
+      <guid>https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/</guid>
+      <description>TechCrunch — Max Spero acknowledged that his company’s detector can make mistakes, a reason to review a flagged text before acting on a score.</description>
+      <pubDate>Sun, 06 Dec 2026 16:32:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>YouTube changes how AI music earns subscription revenue</title>
+      <link>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</link>
+      <guid>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</guid>
+      <description>TechCrunch — YouTube says fully AI-generated tracks will lose eligibility for subscription payouts. The tracks can still appear on the platform.</description>
+      <pubDate>Sat, 05 Dec 2026 18:51:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Qwen4 divides its work across experts</title>
+      <link>https://huggingface.co/blog/qwen4</link>
+      <guid>https://huggingface.co/blog/qwen4</guid>
+      <description>Hugging Face — The team reports that each token activates about 3.8 billion parameters from a main network of roughly 35 billion.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>TSMC plans another $100 billion for Arizona chipmaking</title>
+      <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</link>
+      <guid>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</guid>
+      <description>TechCrunch — TechCrunch reports a further investment in US manufacturing capacity as demand for chips grows.</description>
+      <pubDate>Fri, 04 Dec 2026 22:07:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sierra says Codex compressed a three-month project into two days</title>
+      <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
+      <guid>https://openai.com/business/customer-stories/sierra-internal-ai-codex</guid>
+      <description>OpenAI — The company used a coding agent to build an internal platform that helps staff find information and prepare for meetings.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Gemini lets developers change tools mid-conversation</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</link>
+      <guid>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</guid>
+      <description>Google AI — Developers can revise instructions or switch available tools without losing the cached prompt during a conversation.</description>
+      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How OpenAI checks whether models follow intended behavior</title>
+      <link>https://openai.com/index/how-we-measure-alignment</link>
+      <guid>https://openai.com/index/how-we-measure-alignment</guid>
+      <description>OpenAI — OpenAI describes three ways to find problems across a model’s life cycle, from fixed tests to monitoring and adversarial audits.</description>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>EVA-Bench puts multilingual voice agents to the test</title>
+      <link>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</link>
+      <guid>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</guid>
+      <description>Hugging Face — ServiceNow’s team highlights a failure that English-only tests can miss. In another language, a spoken letter and digit can sound identical.</description>
+      <pubDate>Wed, 02 Dec 2026 15:06:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI expands access to dots in ChatGPT Plus</title>
+      <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
+      <guid>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
+      <description>OpenAI — Plus subscribers worldwide can use the assistant to handle recurring work across connected apps.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CellGemma predicts how cells respond to candidate treatments</title>
+      <link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
+      <guid>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</guid>
+      <description>Google DeepMind — DeepMind’s model helps cancer researchers decide which potential treatments warrant a closer look in the lab.</description>
+      <pubDate>Tue, 01 Dec 2026 17:01:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI and AWS expand their enterprise partnership</title>
+      <link>https://openai.com/index/openai-aws-reinvent-2026</link>
+      <guid>https://openai.com/index/openai-aws-reinvent-2026</guid>
+      <description>OpenAI — The companies announced plans at re:Invent to help customers move AI applications into production and strengthen their defenses.</description>
+      <pubDate>Tue, 01 Dec 2026 16:30:00 +0000</pubDate>
+    </item>
   </channel>
 </rss>

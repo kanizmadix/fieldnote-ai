@@ -27,5 +27,151 @@
         "published": "2026-12-21T19:58:28+00:00"
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "retrospective": true,
+    "stories": [
+      {
+        "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+        "source": "TechCrunch",
+        "topic": "Speech AI",
+        "published": "2026-12-07T14:00:00+00:00",
+        "title": "Cohere adds a smaller transcription model",
+        "summary": "The open-source speech release includes a Nano variant and a dictation mode that cleans up spoken language."
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+        "title": "Google and Kaggle introduce a five-day AI evaluation course",
+        "summary": "The intensive gives developers a structured way to study how to test AI systems. Google announced registration for the course.",
+        "published": "2026-12-07T18:00:00+00:00",
+        "source": "Google AI",
+        "topic": "Evaluation"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "retrospective": true,
+    "stories": [
+      {
+        "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+        "source": "TechCrunch",
+        "topic": "Evaluation",
+        "published": "2026-12-06T16:32:36+00:00",
+        "title": "Pangram’s CEO cautions against treating AI detection as proof",
+        "summary": "Max Spero acknowledged that his company’s detector can make mistakes, a reason to review a flagged text before acting on a score."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "retrospective": true,
+    "stories": [
+      {
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "source": "TechCrunch",
+        "topic": "AI industry",
+        "published": "2026-12-05T18:51:03+00:00",
+        "title": "YouTube changes how AI music earns subscription revenue",
+        "summary": "YouTube says fully AI-generated tracks will lose eligibility for subscription payouts. The tracks can still appear on the platform."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "retrospective": true,
+    "stories": [
+      {
+        "url": "https://huggingface.co/blog/qwen4",
+        "title": "How Qwen4 divides its work across experts",
+        "summary": "The team reports that each token activates about 3.8 billion parameters from a main network of roughly 35 billion.",
+        "published": "2026-12-04T00:00:00+00:00",
+        "source": "Hugging Face",
+        "topic": "AI models"
+      },
+      {
+        "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+        "source": "TechCrunch",
+        "topic": "Infrastructure",
+        "published": "2026-12-04T22:07:35+00:00",
+        "title": "TSMC plans another $100 billion for Arizona chipmaking",
+        "summary": "TechCrunch reports a further investment in US manufacturing capacity as demand for chips grows."
+      },
+      {
+        "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+        "title": "Sierra says Codex compressed a three-month project into two days",
+        "summary": "The company used a coding agent to build an internal platform that helps staff find information and prepare for meetings.",
+        "published": "2026-12-04T00:00:00+00:00",
+        "source": "OpenAI",
+        "topic": "Developer tools"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "retrospective": true,
+    "stories": [
+      {
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "title": "Gemini lets developers change tools mid-conversation",
+        "summary": "Developers can revise instructions or switch available tools without losing the cached prompt during a conversation.",
+        "published": "2026-12-03T18:00:00+00:00",
+        "source": "Google AI",
+        "topic": "Developer tools"
+      },
+      {
+        "url": "https://openai.com/index/how-we-measure-alignment",
+        "title": "How OpenAI checks whether models follow intended behavior",
+        "summary": "OpenAI describes three ways to find problems across a model’s life cycle, from fixed tests to monitoring and adversarial audits.",
+        "published": "2026-12-03T12:00:00+00:00",
+        "source": "OpenAI",
+        "topic": "Evaluation"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "retrospective": true,
+    "stories": [
+      {
+        "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+        "title": "EVA-Bench puts multilingual voice agents to the test",
+        "summary": "ServiceNow’s team highlights a failure that English-only tests can miss. In another language, a spoken letter and digit can sound identical.",
+        "published": "2026-12-02T15:06:47+00:00",
+        "source": "Hugging Face",
+        "topic": "Evaluation"
+      },
+      {
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+        "title": "OpenAI expands access to dots in ChatGPT Plus",
+        "summary": "Plus subscribers worldwide can use the assistant to handle recurring work across connected apps.",
+        "published": "2026-12-02T00:00:00+00:00",
+        "source": "OpenAI",
+        "topic": "Applied AI"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "retrospective": true,
+    "stories": [
+      {
+        "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+        "title": "CellGemma predicts how cells respond to candidate treatments",
+        "summary": "DeepMind’s model helps cancer researchers decide which potential treatments warrant a closer look in the lab.",
+        "published": "2026-12-01T17:01:46+00:00",
+        "source": "Google DeepMind",
+        "topic": "Research"
+      },
+      {
+        "url": "https://openai.com/index/openai-aws-reinvent-2026",
+        "title": "OpenAI and AWS expand their enterprise partnership",
+        "summary": "The companies announced plans at re:Invent to help customers move AI applications into production and strengthen their defenses.",
+        "published": "2026-12-01T16:30:00+00:00",
+        "source": "OpenAI",
+        "topic": "AI industry"
+      }
+    ]
   }
 ]
