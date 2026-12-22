@@ -370,7 +370,6 @@ article:has(a:hover) .credit {
   gap: 30px;
   padding: 22px 0;
   border-top: 1px solid var(--line);
-  margin-bottom: -40px;
 }
 .issue b,
 .issue svg {
@@ -560,7 +559,7 @@ input {
     gap: 12px;
     flex-wrap: wrap;
   }
-  .issue span {
+  .issue ul {
     order: 3;
     width: 100%;
   }
@@ -709,5 +708,41 @@ button:disabled {
   }
   dialog {
     padding-inline: 16px;
+  }
+}
+
+#stories:has(.issue) {
+  row-gap: 0;
+}
+.month-heading {
+  grid-column: 1/-1;
+  padding: 18px 0;
+  color: var(--accent);
+}
+.issue b {
+  min-width: 125px;
+}
+.issue small {
+  display: block;
+  font-weight: 450;
+  margin-top: 5px;
+  color: var(--muted);
+}
+.issue ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  line-height: 1.45;
+}
+.issue li + li {
+  margin-top: 5px;
+}
+.issue li {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 760px) {
+  .issue small {
+    display: inline;
+    margin-left: 10px;
   }
 }

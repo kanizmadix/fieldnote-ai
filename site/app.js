@@ -254,6 +254,8 @@ function results(query, date) {
     matches.length +
     (matches.length === 1 ? " story" : " stories") +
     (date ? " in this edition" : " across all editions");
+  if (date && editions.find((e) => e.date === date)?.retrospective)
+    $("matches").textContent += " · Retrospective edition";
   if (!matches.length) {
     $("stories").innerHTML =
       "<p>No matches. Try a different keyword or clear the filters.</p>";
@@ -319,16 +321,35 @@ function render() {
   $("stories").replaceChildren();
   if (query || date) return results(query, date);
   if (archive) {
+    const count = editions.reduce((n, e) => n + e.stories.length, 0);
+    $("stamp").textContent =
+      editions.length + " editions · " + count + " stories";
+    let month = "";
     for (const e of editions) {
+      if (e.date.slice(0, 7) !== month) {
+        month = e.date.slice(0, 7);
+        const label = document.createElement("h2");
+        label.className = "month-heading";
+        label.textContent = dateText(e.date, {
+          month: "long",
+          year: "numeric",
+        });
+        $("stories").append(label);
+      }
       const link = document.createElement("a");
       link.className = "issue";
       link.href = "#" + e.date;
+      const titles = e.stories
+        .map((s) => "<li>" + escapeText(s.title) + "</li>")
+        .join("");
       link.innerHTML =
         "<b>" +
-        dateText(e.date, { day: "numeric", month: "short", year: "numeric" }) +
-        "</b><span>" +
-        escapeText(e.stories[0].title) +
-        "</span>" +
+        dateText(e.date, { weekday: "short", day: "numeric", month: "short" }) +
+        "<small>" +
+        (e.retrospective ? "Retrospective" : "Daily brief") +
+        "</small></b><ul>" +
+        titles +
+        "</ul>" +
         icon("arrow");
       $("stories").append(link);
     }

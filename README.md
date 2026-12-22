@@ -19,7 +19,7 @@ Visit http://localhost:8000. Run `python3 scripts/brief.py` with curl installed 
 
 The collector checks OpenAI, Anthropic, Google DeepMind, Google AI, Hugging Face, AWS Machine Learning, Databricks, TechCrunch and arXiv cs.LG. Only articles dated within the previous 48 hours qualify. Ranking weighs recency, numeric evidence, major model news and topic diversity. Each edition uses different publishers. URL and headline checks reduce repetition across the archive.
 
-The launch edition was edited by hand. Subsequent issues use headlines and short attributed extracts, including some truncated sentences. Numbers reflect publisher claims. Hardware and test conditions can vary. Preprints may change before peer review. Follow the source links for context and corrections.
+December 1–21, 2026 editions are retrospectives assembled on December 22 from dated publisher pages. Each uses the source date, and the archive marks these editions as retrospective. The December 22 launch edition was edited by hand. Subsequent issues use headlines and short attributed extracts, including some truncated sentences. Numbers reflect publisher claims. Hardware and test conditions can vary. Preprints may change before peer review. Follow the source links for context and corrections.
 
 GitHub Actions runs at 02:43 UTC (08:13 IST) with a fallback at 06:43 UTC. If no fresh item qualifies, the previous edition stays available. A successful edition blocks repeat publication that day. Manual runs also test the live feeds in a temporary directory. The owner is credited as author and GitHub Actions as committer. Only the JSON archive and RSS feed are committed automatically.
 
