@@ -44,6 +44,23 @@
         </div>
         <div id="stamp"></div>
       </div>
+      <div role="search" class="filters">
+        <label
+          ><svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10" cy="10" r="7" />
+            <path d="m15 15 6 6" />
+          </svg>
+          <input
+            id="search"
+            type="search"
+            maxlength="120"
+            aria-label="Search all editions"
+            placeholder="Search stories, topics or sources…"
+        /></label>
+        <button id="calendar" aria-haspopup="dialog" disabled>All dates</button>
+        <button id="reset" hidden>Clear</button>
+      </div>
+      <div role="status" id="matches"></div>
       <div id="stories" tabindex="-1"><p>Loading the edition…</p></div>
       <noscript
         >Read the latest headlines in the

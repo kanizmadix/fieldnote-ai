@@ -77,3 +77,15 @@ class TestBrief(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 publish(NOW + timedelta(days=1), site, loader)
             self.assertEqual((site / "editions.json").read_bytes(), original)
+
+    def test_all_editions_remain_searchable_beyond_rss_window(self):
+        with tempfile.TemporaryDirectory() as folder:
+            site = Path(folder)
+            archive = [
+                {"date": (NOW - timedelta(days=i)).date().isoformat(), "stories": []}
+                for i in range(1, 32)
+            ]
+            path = site / "editions.json"
+            path.write_text(json.dumps(archive))
+            publish(NOW, site, sample)
+            self.assertEqual(json.loads(path.read_text())[1:], archive)

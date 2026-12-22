@@ -252,8 +252,8 @@ def publish(now, site=SITE, loader=collect):
     if not stories:
         raise RuntimeError("No fresh stories. Keeping previous edition.")
     edition = {"date": today, "stories": stories}
-    archive = [edition] + archive[:29]
-    xml = rss(archive)
+    archive = [edition] + archive
+    xml = rss(archive[:30])
     ET.fromstring(xml)
     (site / "feed.xml").write_bytes(xml)
     target.write_text(json.dumps(archive, ensure_ascii=False, indent=2) + "\n")

@@ -2,7 +2,7 @@
 
 [Daily brief](https://kanizmadix.github.io/fieldnote-ai/) · [RSS](https://kanizmadix.github.io/fieldnote-ai/feed.xml) · [Publish history](https://github.com/kanizmadix/fieldnote-ai/actions/workflows/publish.yml)
 
-One minute of reading on AI, data science and machine learning. Up to three stories per day, each linked directly to the publisher. The static site includes original procedural artwork, reduced motion, light and dark themes, local bookmarks and a 30-edition archive.
+One minute of reading on AI, data science and machine learning. Up to three stories per day, each linked directly to the publisher. The static site includes original procedural artwork, reduced motion, light and dark themes, local bookmarks and a searchable archive. Search across headlines, sources, topics and summaries, or combine terms with the calendar to filter by edition date. Copy the URL to share a search. The archive retains all published editions while RSS carries the latest 30.
 
 ## Run locally
 

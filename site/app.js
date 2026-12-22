@@ -81,14 +81,14 @@ $("rss").onclick = () => {
 $("about").onclick = () =>
   show(
     "How it works",
-    "<p>Every morning at 08:13 IST, Fieldnote looks for stories published in the last 48 hours. We check OpenAI, Anthropic, Google AI, DeepMind, AWS, Databricks, Hugging Face, TechCrunch and arXiv.</p><p>Software ranks recent posts, favors measurable results and selects up to three different sources. Notes include publisher excerpts. Preprints have not necessarily been peer reviewed. Benchmark claims belong to the source.</p><p>The archive holds 30 editions. Saved stories stay in this browser.</p>",
+    "<p>Every morning at 08:13 IST, Fieldnote looks for stories published in the last 48 hours. We check OpenAI, Anthropic, Google AI, DeepMind, AWS, Databricks, Hugging Face, TechCrunch and arXiv.</p><p>Software ranks recent posts, favors measurable results and selects up to three different sources. Notes include publisher excerpts. Preprints have not necessarily been peer reviewed. Benchmark claims belong to the source.</p><p>Search all published editions by keyword or edition date. The dates on source links refer to the original publication. Saved stories stay in this browser.</p>",
   );
 const dateText = (s, opts) =>
   new Date(s.slice(0, 10) + "T00:00Z").toLocaleDateString("en-GB", {
     timeZone: "UTC",
     ...opts,
   });
-function draw(s, i, day) {
+function draw(s, i, day, filtered = false) {
   const card = document.createElement("article");
   const url = new URL(s.url);
   if (url.protocol !== "https:") return;
@@ -101,6 +101,7 @@ function draw(s, i, day) {
   <h2><a target="_blank" rel="noopener noreferrer" href="${escapeText(url.href)}">${escapeText(s.title)}</a></h2>
   <p>${note}</p>
   <div class="credit">${escapeText(s.source)} <i>·</i> ${dateText(s.published, { day: "numeric", month: "short" })} ${icon("arrow")}</div>`;
+  if (filtered) card.querySelector(".idx").textContent = dateLabel(day);
   const button = card.querySelector("button");
   function update() {
     const active = saved.some((row) => row.url === s.url);
@@ -136,11 +137,159 @@ function draw(s, i, day) {
     Number(day.replaceAll("-", "")),
   );
 }
+const search = $("search");
+const dateLabel = (day) =>
+  dateText(day, { day: "numeric", month: "short", year: "numeric" });
+function filters() {
+  const key = location.hash.slice(1);
+  const params = new URLSearchParams(
+    key.startsWith("search?") ? key.slice(7) : "",
+  );
+  const date = params.get("date") || key;
+  return {
+    query: params.get("q") || "",
+    date: /^\d{4}-\d{2}-\d{2}$/.test(date) ? date : "",
+  };
+}
+function applyFilters(date, typing = false) {
+  const params = new URLSearchParams();
+  if (search.value.trim()) params.set("q", search.value);
+  if (date) params.set("date", date);
+  const hash = params.size ? "#search?" + params : "#latest";
+  if (typing) {
+    const action = location.hash.startsWith("#search?")
+      ? "replaceState"
+      : "pushState";
+    history[action](null, "", hash);
+    render();
+  } else location.hash = hash;
+}
+search.oninput = () => applyFilters(filters().date, true);
+$("reset").onclick = () => {
+  search.value = "";
+  applyFilters("");
+  search.focus();
+};
+$("calendar").onclick = () => {
+  if (!editions) return;
+  const selected = filters().date;
+  const available = new Set(editions.map((e) => e.date));
+  const months = [
+    ...new Set(editions.map((e) => e.date.slice(0, 7))),
+  ].reverse();
+  let index = available.has(selected)
+    ? months.indexOf(selected.slice(0, 7))
+    : months.length - 1;
+  show(
+    "Choose an edition",
+    '<p>Highlighted dates have a published brief.</p><div class="month"><button id="prev" aria-label="Previous month with editions">←</button><b aria-live="polite" id="month"></b><button id="next" aria-label="Next month with editions">→</button></div><div id="days"></div><button class="solid" id="any">All dates</button>',
+  );
+  function fill() {
+    const month = months[index];
+    const first = new Date(month + "-01T00:00Z");
+    const last = new Date(
+      Date.UTC(first.getUTCFullYear(), first.getUTCMonth() + 1, 0),
+    ).getUTCDate();
+    $("month").textContent = dateText(month + "-01", {
+      month: "long",
+      year: "numeric",
+    });
+    $("prev").disabled = index === 0;
+    $("next").disabled = index === months.length - 1;
+    $("days").innerHTML = "Mo Tu We Th Fr Sa Su"
+      .split(" ")
+      .map((x) => "<span>" + x + "</span>")
+      .join("");
+    for (let n = 1; n <= last; n++) {
+      const day = month + "-" + String(n).padStart(2, "0");
+      const cell = document.createElement("button");
+      if (n === 1)
+        cell.style.gridColumnStart = 1 + ((first.getUTCDay() + 6) % 7);
+      cell.textContent = n;
+      cell.disabled = !available.has(day);
+      cell.setAttribute("aria-label", dateLabel(day));
+      cell.setAttribute("aria-pressed", day === selected);
+      cell.onclick = () => {
+        dialog.close();
+        applyFilters(day);
+      };
+      $("days").append(cell);
+    }
+  }
+  $("prev").onclick = () => {
+    index--;
+    fill();
+  };
+  $("next").onclick = () => {
+    index++;
+    fill();
+  };
+  $("any").onclick = () => {
+    dialog.close();
+    applyFilters("");
+  };
+  fill();
+};
+function results(query, date) {
+  const terms = query.toLowerCase().trim().split(/\s+/);
+  const matches = [];
+  for (const edition of editions) {
+    if (date && date !== edition.date) continue;
+    for (const s of edition.stories) {
+      const text = [s.title, s.summary, s.source, s.topic]
+        .join(" ")
+        .toLowerCase();
+      if (terms.every((term) => text.includes(term)))
+        matches.push({ ...s, day: edition.date });
+    }
+  }
+  $("heading").innerHTML = query
+    ? "Search <em>Results</em>"
+    : "Daily <em>Brief</em>";
+  $("kicker").textContent = query
+    ? "Fieldnote  /  Archive"
+    : "AI  /  Data  /  Machine learning";
+  $("stamp").textContent = "";
+  $("matches").textContent =
+    matches.length +
+    (matches.length === 1 ? " story" : " stories") +
+    (date ? " in this edition" : " across all editions");
+  if (!matches.length) {
+    $("stories").innerHTML =
+      "<p>No matches. Try a different keyword or clear the filters.</p>";
+    return;
+  }
+  let offset = 0;
+  const more = document.createElement("button");
+  more.className = "solid more";
+  more.textContent = "Show more stories";
+  function page() {
+    more.remove();
+    const start = offset;
+    for (const story of matches.slice(offset, offset + 6))
+      draw(story, offset++, story.day, true);
+    if (offset < matches.length) $("stories").append(more);
+    if (start) $("stories").children[start].querySelector("a").focus();
+  }
+  more.onclick = page;
+  page();
+}
+
 function render() {
   if (!editions) return;
   const key = location.hash.slice(1) || "latest",
     archive = key === "archive",
     library = key === "saved";
+  const { query, date } = filters();
+  if (search.value !== query) search.value = query;
+  $("calendar").disabled = false;
+  $("calendar").innerHTML =
+    icon("calendar") +
+    (date && editions.some((e) => e.date === date)
+      ? dateLabel(date)
+      : "All dates");
+  $("reset").hidden = !(query || date);
+  $("matches").textContent = "";
   const edition = editions.find((e) => e.date === key) || editions[0];
   const day = edition.date;
   const rows = library ? saved : edition.stories;
@@ -168,6 +317,7 @@ function render() {
       ? ""
       : `<a href="#archive">${icon("calendar")}${dateText(day, { weekday: "long", day: "numeric", month: "long", year: "numeric" })}</a><span>${rows.length} ${rows.length === 1 ? "story" : "stories"} · 1 min read</span>`;
   $("stories").replaceChildren();
+  if (query || date) return results(query, date);
   if (archive) {
     for (const e of editions) {
       const link = document.createElement("a");
