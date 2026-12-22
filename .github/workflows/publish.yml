@@ -1,0 +1,88 @@
+name: Publish Fieldnote
+on:
+  schedule:
+    # 08:13 IST, with a second chance at 12:13 IST.
+    - cron: '43 2,6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - '.github/workflows/publish.yml'
+
+permissions: {}
+
+jobs:
+  refresh:
+    if: github.event_name != 'push' && github.ref == 'refs/heads/main' && github.repository == 'kanizmadix/fieldnote-ai'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: fieldnote-refresh
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - run: python3 -m unittest discover -s tests
+      - name: Verify live source access in isolation
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          python3 - <<'PYTHON'
+          from datetime import datetime, UTC
+          from pathlib import Path
+          from tempfile import TemporaryDirectory
+          from scripts.brief import publish
+          with TemporaryDirectory() as tmp:
+              publish(datetime.now(UTC), Path(tmp))
+          PYTHON
+      - name: Build the daily edition
+        run: python3 scripts/brief.py
+      - name: Commit changed publication files
+        run: |
+          git add -- site/editions.json site/feed.xml
+          if git diff --cached --quiet; then
+            echo "No new edition. Republishing the current site." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git diff --cached --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --author='Kanishk S <139732053+kanizmadix@users.noreply.github.com>' \
+            -m "Publish Fieldnote for $(date -u +%F)" -- site/editions.json site/feed.xml
+          git push origin HEAD:main
+
+  # Actions token pushes do not trigger a second push workflow.
+  deploy:
+    needs: refresh
+    if: >-
+      !cancelled() && github.ref == 'refs/heads/main' &&
+      (github.event_name == 'push' || needs.refresh.result == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v5

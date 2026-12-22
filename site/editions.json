@@ -1,0 +1,31 @@
+[
+  {
+    "date": "2026-12-22",
+    "stories": [
+      {
+        "title": "Meta faces an antitrust challenge over WhatsApp AI in India",
+        "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+        "source": "TechCrunch",
+        "topic": "AI industry",
+        "summary": "An Indian nonprofit wants regulators to block Meta’s Muse on WhatsApp unless rival AI assistants get access too.",
+        "published": "2026-12-22T13:33:18+00:00"
+      },
+      {
+        "title": "Liquid AI reports up to 4.5× faster LFM3 on mobile",
+        "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "source": "Hugging Face",
+        "topic": "Machine learning",
+        "summary": "On a Galaxy S26 Ultra, the team measured 178 tokens per second with a draft model, up from 40 without it.",
+        "published": "2026-12-21T18:12:39+00:00"
+      },
+      {
+        "title": "Claude Opus 5.6 and Sonnet 5.6 arrive on AWS",
+        "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+        "source": "AWS ML",
+        "topic": "AI models",
+        "summary": "Developers can now access both Anthropic models through Amazon Bedrock or Claude Platform on AWS.",
+        "published": "2026-12-21T19:58:28+00:00"
+      }
+    ]
+  }
+]

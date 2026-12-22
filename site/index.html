@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Fieldnote — Daily AI &amp; Data Brief</title>
+    <meta
+      name="description"
+      content="At most three stories a day about AI, machine learning and data science, linked to the original sources."
+    />
+    <link rel="icon" href="mark.svg" />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="Fieldnote RSS"
+      href="feed.xml"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="art.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#stories">Skip to stories</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#latest"
+          ><img src="mark.svg" width="36" height="36" alt="" />Fieldnote</a
+        >
+        <nav aria-label="Editions">
+          <a href="#latest">Daily brief</a><a href="#archive">Archive</a
+          ><a href="#saved">Saved <span id="count"></span></a>
+        </nav>
+        <div class="tools">
+          <button id="theme" aria-label="Switch theme"></button
+          ><button id="rss">Subscribe</button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <div id="mast">
+        <div>
+          <div class="label" id="kicker"></div>
+          <h1 id="heading">Daily <em>Brief</em></h1>
+        </div>
+        <div id="stamp"></div>
+      </div>
+      <div id="stories" tabindex="-1"><p>Loading the edition…</p></div>
+      <noscript
+        >Read the latest headlines in the
+        <a href="feed.xml">RSS feed</a>.</noscript
+      >
+    </main>
+    <footer class="wrap">
+      <span>Fieldnote <i>/</i> AI, machine learning &amp; data science</span>
+      <div>
+        <button id="about">How it works</button
+        ><a href="https://github.com/kanizmadix/fieldnote-ai">GitHub ↗</a
+        ><a href="feed.xml">RSS ↗</a>
+      </div>
+    </footer>
+    <dialog>
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <div id="modal"></div>
+    </dialog>
+    <div role="status" id="status"></div>
+  </body>
+</html>
