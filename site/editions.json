@@ -29,6 +29,128 @@
     ]
   },
   {
+    "date": "2026-12-14",
+    "retrospective": true,
+    "stories": [
+      {
+        "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+        "title": "Ollive AI tests a way to flag agent policy violations",
+        "summary": "The team uses the Decisions API to identify potential breaches and Codex to test fixes as part of its approach to AI liability.",
+        "published": "2026-12-14T00:00:00+00:00",
+        "source": "OpenAI",
+        "topic": "Applied AI"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "retrospective": true,
+    "stories": [
+      {
+        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "source": "TechCrunch",
+        "topic": "AI research",
+        "published": "2026-12-13T19:33:17+00:00",
+        "title": "What nearly half a million Claude users asked Anthropic for",
+        "summary": "Safety emerged as a leading request among 490,074 Claude and Claude Code users surveyed. The responses reflect a self-selected group."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "retrospective": true,
+    "stories": [
+      {
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "source": "TechCrunch",
+        "topic": "AI policy",
+        "published": "2026-12-12T18:00:00+00:00",
+        "title": "Former OpenAI and Anthropic staff take safety concerns to lawmakers",
+        "summary": "Former safety staff argued that competition between labs creates incentives to move faster than they consider safe."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "retrospective": true,
+    "stories": [
+      {
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+        "title": "DeepMind models suggest ways to ease power grid congestion",
+        "summary": "The team reports that CANOS-PST and CANOS-Switch can propose changes to grid operators in milliseconds.",
+        "published": "2026-12-11T14:59:34+00:00",
+        "source": "Google DeepMind",
+        "topic": "Applied AI"
+      },
+      {
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "title": "OpenAI introduces GPT-6.3 Astra",
+        "summary": "OpenAI positioned Astra as its flagship for demanding tasks. Its launch announcement provides the model’s capabilities and evaluation results.",
+        "published": "2026-12-11T19:00:00+00:00",
+        "source": "OpenAI",
+        "topic": "AI models"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "retrospective": true,
+    "stories": [
+      {
+        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+        "title": "AlphaFold Kinome traces how cells send signals across six species",
+        "summary": "DeepMind uses three-dimensional protein structures to investigate which molecules pass messages inside cells.",
+        "published": "2026-12-10T13:59:25+00:00",
+        "source": "Google DeepMind",
+        "topic": "Research"
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+        "title": "Google adds a second check for AI content",
+        "summary": "SynthID Detector can now inspect C2PA credentials alongside watermark checks. Google also introduced the Verify AI API for developers.",
+        "published": "2026-12-10T17:00:00+00:00",
+        "source": "Google AI",
+        "topic": "Data provenance"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "retrospective": true,
+    "stories": [
+      {
+        "url": "https://huggingface.co/blog/recall-eval",
+        "title": "Recall-eval asks what coding agents remember",
+        "summary": "The dataset tests memory across tool calls and results, which take up much more of a coding session than ordinary dialogue.",
+        "published": "2026-12-09T00:00:00+00:00",
+        "source": "Hugging Face",
+        "topic": "Evaluation"
+      },
+      {
+        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+        "title": "OpenAI examines the resource cost of answering a prompt",
+        "summary": "The study estimates water use, electricity and emissions for ChatGPT and Codex queries and explains the limits of per-query estimates.",
+        "published": "2026-12-09T09:00:00+00:00",
+        "source": "OpenAI",
+        "topic": "Infrastructure"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "retrospective": true,
+    "stories": [
+      {
+        "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+        "title": "Google brings stepwise image edits to Search",
+        "summary": "Nano Banana 3 lets people refine generated images one change at a time and request transparent backgrounds directly in Search.",
+        "published": "2026-12-08T17:00:00+00:00",
+        "source": "Google AI",
+        "topic": "Applied AI"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "retrospective": true,
     "stories": [

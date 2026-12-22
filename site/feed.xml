@@ -26,6 +26,76 @@
       <pubDate>Mon, 21 Dec 2026 19:58:28 +0000</pubDate>
     </item>
     <item>
+      <title>Ollive AI tests a way to flag agent policy violations</title>
+      <link>https://openai.com/business/customer-stories/ollive-ai-decisions-api</link>
+      <guid>https://openai.com/business/customer-stories/ollive-ai-decisions-api</guid>
+      <description>OpenAI — The team uses the Decisions API to identify potential breaches and Codex to test fixes as part of its approach to AI liability.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>What nearly half a million Claude users asked Anthropic for</title>
+      <link>https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</link>
+      <guid>https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</guid>
+      <description>TechCrunch — Safety emerged as a leading request among 490,074 Claude and Claude Code users surveyed. The responses reflect a self-selected group.</description>
+      <pubDate>Sun, 13 Dec 2026 19:33:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Former OpenAI and Anthropic staff take safety concerns to lawmakers</title>
+      <link>https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/</link>
+      <guid>https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/</guid>
+      <description>TechCrunch — Former safety staff argued that competition between labs creates incentives to move faster than they consider safe.</description>
+      <pubDate>Sat, 12 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>DeepMind models suggest ways to ease power grid congestion</title>
+      <link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</link>
+      <guid>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</guid>
+      <description>Google DeepMind — The team reports that CANOS-PST and CANOS-Switch can propose changes to grid operators in milliseconds.</description>
+      <pubDate>Fri, 11 Dec 2026 14:59:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI introduces GPT-6.3 Astra</title>
+      <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
+      <guid>https://openai.com/index/introducing-gpt-6-3-astra</guid>
+      <description>OpenAI — OpenAI positioned Astra as its flagship for demanding tasks. Its launch announcement provides the model’s capabilities and evaluation results.</description>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AlphaFold Kinome traces how cells send signals across six species</title>
+      <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link>
+      <guid>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</guid>
+      <description>Google DeepMind — DeepMind uses three-dimensional protein structures to investigate which molecules pass messages inside cells.</description>
+      <pubDate>Thu, 10 Dec 2026 13:59:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google adds a second check for AI content</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/</link>
+      <guid>https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/</guid>
+      <description>Google AI — SynthID Detector can now inspect C2PA credentials alongside watermark checks. Google also introduced the Verify AI API for developers.</description>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Recall-eval asks what coding agents remember</title>
+      <link>https://huggingface.co/blog/recall-eval</link>
+      <guid>https://huggingface.co/blog/recall-eval</guid>
+      <description>Hugging Face — The dataset tests memory across tool calls and results, which take up much more of a coding session than ordinary dialogue.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI examines the resource cost of answering a prompt</title>
+      <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use</link>
+      <guid>https://openai.com/index/how-much-water-and-electricity-does-ai-use</guid>
+      <description>OpenAI — The study estimates water use, electricity and emissions for ChatGPT and Codex queries and explains the limits of per-query estimates.</description>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google brings stepwise image edits to Search</title>
+      <link>https://blog.google/products-and-platforms/products/search/nano-banana-3-search/</link>
+      <guid>https://blog.google/products-and-platforms/products/search/nano-banana-3-search/</guid>
+      <description>Google AI — Nano Banana 3 lets people refine generated images one change at a time and request transparent backgrounds directly in Search.</description>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Cohere adds a smaller transcription model</title>
       <link>https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/</link>
       <guid>https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/</guid>
