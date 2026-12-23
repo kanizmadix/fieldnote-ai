@@ -12,13 +12,16 @@ jobs:
   test:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    strategy:
+      matrix:
+        python: ['3.11', '3.14']
     steps:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - uses: actions/setup-python@v7
         with:
-          python-version: '3.11'
+          python-version: ${{ matrix.python }}
       - run: python3 -m unittest discover -s tests
       - run: node --check site/app.js
       - run: node --check site/art.js

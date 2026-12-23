@@ -28,7 +28,7 @@ jobs:
           ref: main
       - uses: actions/setup-python@v7
         with:
-          python-version: '3.11'
+          python-version: '3.14'
       - run: python3 -m unittest discover -s tests
       - name: Verify live source access in isolation
         if: github.event_name == 'workflow_dispatch'
