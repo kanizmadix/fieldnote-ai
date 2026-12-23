@@ -5,6 +5,27 @@
     <link>https://kanizmadix.github.io/fieldnote-ai/</link>
     <description>Three stories or fewer on AI, data and machine learning.</description>
     <item>
+      <title>Learning Layer-Specific Ternary Thresholds via Hypernetwork Meta-Optimization</title>
+      <link>https://arxiv.org/abs/2612.36638</link>
+      <guid>https://arxiv.org/abs/2612.36638</guid>
+      <description>arXiv — Ternary quantization restricts weights to {-1, 0, +1}, achieving up to 16x theoretical memory reduction, but its effectiveness hinges on choosing appropriate…</description>
+      <pubDate>Wed, 23 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
+      <link>https://openai.com/index/chatgpt-financial-services-updates</link>
+      <guid>https://openai.com/index/chatgpt-financial-services-updates</guid>
+      <description>OpenAI — Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded…</description>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/</link>
+      <guid>https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/</guid>
+      <description>AWS ML — Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK.</description>
+      <pubDate>Tue, 22 Dec 2026 22:45:37 +0000</pubDate>
+    </item>
+    <item>
       <title>Meta faces an antitrust challenge over WhatsApp AI in India</title>
       <link>https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/</link>
       <guid>https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/</guid>
