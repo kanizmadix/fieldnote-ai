@@ -5,6 +5,27 @@
     <link>https://kanizmadix.github.io/fieldnote-ai/</link>
     <description>Three stories or fewer on AI, data and machine learning.</description>
     <item>
+      <title>Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/</link>
+      <guid>https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/</guid>
+      <description>AWS ML — Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses…</description>
+      <pubDate>Thu, 24 Dec 2026 01:38:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off</title>
+      <link>https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/</link>
+      <guid>https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/</guid>
+      <description>TechCrunch — AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.</description>
+      <pubDate>Wed, 23 Dec 2026 16:43:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>An EEG foundation model trained on 250,000 hours of clinical recordings from a single epilepsy center</title>
+      <link>https://arxiv.org/abs/2612.38557</link>
+      <guid>https://arxiv.org/abs/2612.38557</guid>
+      <description>arXiv — Electroencephalography (EEG) is central to diagnosing epilepsy and other neurological diseases, yet laborious to read and only moderately reproducible between experts.</description>
+      <pubDate>Thu, 24 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Learning Layer-Specific Ternary Thresholds via Hypernetwork Meta-Optimization</title>
       <link>https://arxiv.org/abs/2612.36638</link>
       <guid>https://arxiv.org/abs/2612.36638</guid>
