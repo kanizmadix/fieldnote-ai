@@ -5,6 +5,27 @@
     <link>https://kanizmadix.github.io/fieldnote-ai/</link>
     <description>Three stories or fewer on AI, data and machine learning.</description>
     <item>
+      <title>In defense of OpenAI’s anti-capitalist poet AI agents</title>
+      <link>https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</link>
+      <guid>https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</guid>
+      <description>TechCrunch — These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can&amp;#x27;t help but…</description>
+      <pubDate>Thu, 24 Dec 2026 22:32:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptation of Qwen4 for Spoken Dialogue</title>
+      <link>https://arxiv.org/abs/2612.40932</link>
+      <guid>https://arxiv.org/abs/2612.40932</guid>
+      <description>arXiv — Can a model answer spoken reasoning questions yet misunderstand &amp;quot;What is your name?&amp;quot; We adapted 14.95 million speech interface parameters on one RTX…</description>
+      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/</link>
+      <guid>https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/</guid>
+      <description>AWS ML — HPE&amp;#x27;s FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick.</description>
+      <pubDate>Wed, 23 Dec 2026 23:54:25 +0000</pubDate>
+    </item>
+    <item>
       <title>Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore</title>
       <link>https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/</link>
       <guid>https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/</guid>
