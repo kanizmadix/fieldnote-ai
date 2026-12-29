@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-29",
+    "stories": [
+      {
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "source": "TechCrunch",
+        "topic": "AI industry",
+        "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking…",
+        "published": "2026-12-28T20:33:01+00:00"
+      },
+      {
+        "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+        "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+        "source": "AWS ML",
+        "topic": "Applied AI",
+        "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build…",
+        "published": "2026-12-28T17:08:11+00:00"
+      },
+      {
+        "title": "6 ways to stick to your 2027 resolutions with Search",
+        "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+        "source": "Google AI",
+        "topic": "Applied AI",
+        "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+        "published": "2026-12-28T16:00:00+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "stories": [
       {
