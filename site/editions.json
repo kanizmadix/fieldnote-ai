@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-31",
+    "stories": [
+      {
+        "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+        "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+        "source": "AWS ML",
+        "topic": "Applied AI",
+        "summary": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore.",
+        "published": "2026-12-30T19:26:23+00:00"
+      },
+      {
+        "title": "Rotary Transformers Recognize No New Regular Languages",
+        "url": "https://arxiv.org/abs/2612.47198",
+        "source": "arXiv",
+        "topic": "Research · preprint",
+        "summary": "We prove that rotary position embeddings do not change the class of regular languages that a causal Transformer of fixed numerical precision can recognize.",
+        "published": "2026-12-31T05:00:00+00:00"
+      },
+      {
+        "title": "How to get the AI pop-ups in your Google Docs to go away",
+        "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+        "source": "TechCrunch",
+        "topic": "AI industry",
+        "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+        "published": "2026-12-30T15:27:00+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "stories": [
       {

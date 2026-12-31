@@ -5,6 +5,27 @@
     <link>https://kanizmadix.github.io/fieldnote-ai/</link>
     <description>Three stories or fewer on AI, data and machine learning.</description>
     <item>
+      <title>How Senpex built a logistics MCP server on Amazon Bedrock AgentCore</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/</link>
+      <guid>https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/</guid>
+      <description>AWS ML — Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore.</description>
+      <pubDate>Wed, 30 Dec 2026 19:26:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rotary Transformers Recognize No New Regular Languages</title>
+      <link>https://arxiv.org/abs/2612.47198</link>
+      <guid>https://arxiv.org/abs/2612.47198</guid>
+      <description>arXiv — We prove that rotary position embeddings do not change the class of regular languages that a causal Transformer of fixed numerical precision can recognize.</description>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How to get the AI pop-ups in your Google Docs to go away</title>
+      <link>https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/</link>
+      <guid>https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/</guid>
+      <description>TechCrunch — Here&amp;#x27;s what you need to do to get those pesky &amp;quot;write with Gemini&amp;quot; pop-ups to go away.</description>
+      <pubDate>Wed, 30 Dec 2026 15:27:00 +0000</pubDate>
+    </item>
+    <item>
       <title>How a global trading firm runs real-time dashboards on 100x more data</title>
       <link>https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data</link>
       <guid>https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data</guid>
@@ -388,20 +409,6 @@
       <guid>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
       <description>OpenAI — Plus subscribers worldwide can use the assistant to handle recurring work across connected apps.</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>CellGemma predicts how cells respond to candidate treatments</title>
-      <link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
-      <guid>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</guid>
-      <description>Google DeepMind — DeepMind’s model helps cancer researchers decide which potential treatments warrant a closer look in the lab.</description>
-      <pubDate>Tue, 01 Dec 2026 17:01:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAI and AWS expand their enterprise partnership</title>
-      <link>https://openai.com/index/openai-aws-reinvent-2026</link>
-      <guid>https://openai.com/index/openai-aws-reinvent-2026</guid>
-      <description>OpenAI — The companies announced plans at re:Invent to help customers move AI applications into production and strengthen their defenses.</description>
-      <pubDate>Tue, 01 Dec 2026 16:30:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
