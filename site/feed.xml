@@ -5,6 +5,27 @@
     <link>https://kanizmadix.github.io/fieldnote-ai/</link>
     <description>Three stories or fewer on AI, data and machine learning.</description>
     <item>
+      <title>AI is coming up with math that even experts find strange</title>
+      <link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</link>
+      <guid>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</guid>
+      <description>TechCrunch — AI may be coming up with ideas of its own now, including a strange new kind of math.</description>
+      <pubDate>Thu, 31 Dec 2026 19:27:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/</link>
+      <guid>https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/</guid>
+      <description>AWS ML — Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can…</description>
+      <pubDate>Thu, 31 Dec 2026 17:56:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Tale of Two Centers: Understanding and Improving Reward Fine-Tuning of Flow Models</title>
+      <link>https://arxiv.org/abs/2612.49175</link>
+      <guid>https://arxiv.org/abs/2612.49175</guid>
+      <description>arXiv — Reward-based fine-tuning is central to aligning flow models and few-step models, improving their performance on downstream tasks.</description>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>How Senpex built a logistics MCP server on Amazon Bedrock AgentCore</title>
       <link>https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/</link>
       <guid>https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/</guid>
@@ -395,20 +416,6 @@
       <guid>https://openai.com/index/how-we-measure-alignment</guid>
       <description>OpenAI — OpenAI describes three ways to find problems across a model’s life cycle, from fixed tests to monitoring and adversarial audits.</description>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>EVA-Bench puts multilingual voice agents to the test</title>
-      <link>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</link>
-      <guid>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</guid>
-      <description>Hugging Face — ServiceNow’s team highlights a failure that English-only tests can miss. In another language, a spoken letter and digit can sound identical.</description>
-      <pubDate>Wed, 02 Dec 2026 15:06:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAI expands access to dots in ChatGPT Plus</title>
-      <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
-      <guid>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
-      <description>OpenAI — Plus subscribers worldwide can use the assistant to handle recurring work across connected apps.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
