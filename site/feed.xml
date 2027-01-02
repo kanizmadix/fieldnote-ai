@@ -5,6 +5,20 @@
     <link>https://kanizmadix.github.io/fieldnote-ai/</link>
     <description>Three stories or fewer on AI, data and machine learning.</description>
     <item>
+      <title>How to regain control of your feed if you’re sticking with social media</title>
+      <link>https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</link>
+      <guid>https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</guid>
+      <description>TechCrunch — Quitting social media is easier said than done.</description>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Value of Feedback in Measuring Model Regressions</title>
+      <link>https://arxiv.org/abs/2612.49212</link>
+      <guid>https://arxiv.org/abs/2612.49212</guid>
+      <description>arXiv — A model can improve overall while becoming less reliable on some questions.</description>
+      <pubDate>Sat, 02 Jan 2027 05:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>AI is coming up with math that even experts find strange</title>
       <link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</link>
       <guid>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</guid>
@@ -402,20 +416,6 @@
       <guid>https://openai.com/business/customer-stories/sierra-internal-ai-codex</guid>
       <description>OpenAI — The company used a coding agent to build an internal platform that helps staff find information and prepare for meetings.</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gemini lets developers change tools mid-conversation</title>
-      <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</link>
-      <guid>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</guid>
-      <description>Google AI — Developers can revise instructions or switch available tools without losing the cached prompt during a conversation.</description>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How OpenAI checks whether models follow intended behavior</title>
-      <link>https://openai.com/index/how-we-measure-alignment</link>
-      <guid>https://openai.com/index/how-we-measure-alignment</guid>
-      <description>OpenAI — OpenAI describes three ways to find problems across a model’s life cycle, from fixed tests to monitoring and adversarial audits.</description>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

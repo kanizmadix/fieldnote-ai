@@ -1,5 +1,26 @@
 [
   {
+    "date": "2027-01-02",
+    "stories": [
+      {
+        "title": "How to regain control of your feed if you’re sticking with social media",
+        "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+        "source": "TechCrunch",
+        "topic": "AI industry",
+        "summary": "Quitting social media is easier said than done.",
+        "published": "2027-01-01T18:00:00+00:00"
+      },
+      {
+        "title": "The Value of Feedback in Measuring Model Regressions",
+        "url": "https://arxiv.org/abs/2612.49212",
+        "source": "arXiv",
+        "topic": "Research · preprint",
+        "summary": "A model can improve overall while becoming less reliable on some questions.",
+        "published": "2027-01-02T05:00:00+00:00"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "stories": [
       {
